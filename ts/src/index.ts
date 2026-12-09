@@ -1,23 +1,13 @@
 import { MySet } from "./sets/sets";
 
-function main () {
-  const mySet = new MySet();
+function main() {
+  // console.time("sort");
+  const start = performance.now();
 
-  const otherSetCollection = ["John", "Jane", 1, "Sammy"];
-
-  mySet.add("John");
-  mySet.add("Sam");
-  console.log(mySet.values());
-  mySet.add("John");
-  console.log(mySet.values());
-  mySet.has("Summer");
-  mySet.remove("John");
-  console.log(mySet.values());
-  console.log(mySet.size());
-
-  console.log(mySet.union(otherSetCollection))
   
+  const end = performance.now();
+  console.log(`Took ${(end - start).toFixed(2)} ms`);
+  // console.timeEnd("sort");
 }
-
 
 void main();
